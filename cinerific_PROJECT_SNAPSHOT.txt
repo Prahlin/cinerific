@@ -1,5 +1,5 @@
 Cinerific Android PROJECT SNAPSHOT
-Generated: Thu Nov 12 07:23:15 EST 2026
+Updated: Tue Dec 22 22:25:21 EST 2026
 Project directory: /Users/prahlin/gh/cinerific
 
 IMPORTANT INSTRUCTIONS FOR CHATGPT & CODEX:
@@ -49,6 +49,7 @@ PROJECT FILE TREE
 /Users/prahlin/gh/cinerific/.github/alla_vostra_worklog_july1.pdf
 /Users/prahlin/gh/cinerific/.github/copilot-instructions.md
 /Users/prahlin/gh/cinerific/.gitignore
+/Users/prahlin/gh/cinerific/.mcp.json
 /Users/prahlin/gh/cinerific/.venv
 /Users/prahlin/gh/cinerific/.venv/.gitignore
 /Users/prahlin/gh/cinerific/.venv/bin
@@ -1865,7 +1866,9 @@ PROJECT FILE TREE
 /Users/prahlin/gh/cinerific/gradlew
 /Users/prahlin/gh/cinerific/gradlew.bat
 /Users/prahlin/gh/cinerific/launchd
+/Users/prahlin/gh/cinerific/launchd/com.cinerific.largephone.plist
 /Users/prahlin/gh/cinerific/launchd/com.cinerific.standardavd.plist
+/Users/prahlin/gh/cinerific/launchd/com.cinerific.standardphone.plist
 /Users/prahlin/gh/cinerific/read_project.sh
 /Users/prahlin/gh/cinerific/requirements-dev.txt
 /Users/prahlin/gh/cinerific/screenshots
@@ -12022,6 +12025,42 @@ FILE: gradle/wrapper/gradle-wrapper.properties
 
 
 ============================================================
+FILE: launchd/com.cinerific.largephone.plist
+============================================================
+
+     1	<?xml version="1.0" encoding="UTF-8"?>
+     2	<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd">
+     3	<plist version="1.0">
+     4	<dict>
+     5	  <key>Label</key>
+     6	  <string>com.cinerific.largephone</string>
+     7	  <key>ProgramArguments</key>
+     8	  <array>
+     9	    <string>/Users/prahlin/Library/Android/sdk/emulator/emulator</string>
+    10	    <string>-avd</string>
+    11	    <string>Cinerific_Large_Phone</string>
+    12	    <string>-port</string>
+    13	    <string>5558</string>
+    14	    <string>-no-snapshot-load</string>
+    15	    <string>-no-snapshot-save</string>
+    16	    <string>-cores</string>
+    17	    <string>4</string>
+    18	    <string>-gpu</string>
+    19	    <string>host</string>
+    20	  </array>
+    21	  <key>RunAtLoad</key>
+    22	  <true/>
+    23	  <key>KeepAlive</key>
+    24	  <false/>
+    25	  <key>StandardOutPath</key>
+    26	  <string>/Users/prahlin/Library/Logs/Cinerific/large-phone.log</string>
+    27	  <key>StandardErrorPath</key>
+    28	  <string>/Users/prahlin/Library/Logs/Cinerific/large-phone.err.log</string>
+    29	</dict>
+    30	</plist>
+
+
+============================================================
 FILE: launchd/com.cinerific.standardavd.plist
 ============================================================
 
@@ -12053,6 +12092,42 @@ FILE: launchd/com.cinerific.standardavd.plist
     26	  <string>/Users/prahlin/Library/Logs/Cinerific/standard-emulator.log</string>
     27	  <key>StandardErrorPath</key>
     28	  <string>/Users/prahlin/Library/Logs/Cinerific/standard-emulator.err.log</string>
+    29	</dict>
+    30	</plist>
+
+
+============================================================
+FILE: launchd/com.cinerific.standardphone.plist
+============================================================
+
+     1	<?xml version="1.0" encoding="UTF-8"?>
+     2	<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd">
+     3	<plist version="1.0">
+     4	<dict>
+     5	  <key>Label</key>
+     6	  <string>com.cinerific.standardphone</string>
+     7	  <key>ProgramArguments</key>
+     8	  <array>
+     9	    <string>/Users/prahlin/Library/Android/sdk/emulator/emulator</string>
+    10	    <string>-avd</string>
+    11	    <string>Cinerific_Standard_Phone</string>
+    12	    <string>-port</string>
+    13	    <string>5556</string>
+    14	    <string>-no-snapshot-load</string>
+    15	    <string>-no-snapshot-save</string>
+    16	    <string>-cores</string>
+    17	    <string>4</string>
+    18	    <string>-gpu</string>
+    19	    <string>host</string>
+    20	  </array>
+    21	  <key>RunAtLoad</key>
+    22	  <true/>
+    23	  <key>KeepAlive</key>
+    24	  <false/>
+    25	  <key>StandardOutPath</key>
+    26	  <string>/Users/prahlin/Library/Logs/Cinerific/standard-phone.log</string>
+    27	  <key>StandardErrorPath</key>
+    28	  <string>/Users/prahlin/Library/Logs/Cinerific/standard-phone.err.log</string>
     29	</dict>
     30	</plist>
 
