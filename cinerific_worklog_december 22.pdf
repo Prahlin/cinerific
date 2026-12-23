@@ -1,0 +1,282 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 4 /Kids [5 0 R 7 0 R 9 0 R 11 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 6062 >>
+stream
+BT /F2 11.20 Tf 1 0 0 1 36.00 763.70 Tm (Cinerific Android App Work Log - December 22, 2026 \(U.S. EST\)) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 744.00 Tm (Compiled summary for Tuesday, December 22, 2026 \(U.S. Eastern Time\) focused on checking the two existing Cinerific Android) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 733.10 Tm (phone emulators on the M3, verifying read-only access to the selected design frame through Figma Desktop MCP, and closing out) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 722.20 Tm (the launcher, MCP configuration, and project snapshot changes in Git.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 707.70 Tm (This report follows the established Cinerific worklog sequence from July 12 through November 10. The December 19 Standard) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 696.80 Tm (Tablet build and launch are recorded as the prior M3 checkpoint. The December 22 phones stopped at emulator startup, so) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 685.90 Tm (Android boot, app launch, and layout coverage remain open for both phone profiles. The local Figma Desktop metadata call) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 675.00 Tm (passed.) Tj ET
+BT /F2 9.40 Tf 1 0 0 1 36.00 653.70 Tm (Source Materials Reviewed) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 641.50 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 641.50 Tm (Studied all 34 pre-existing Cinerific worklog PDFs at the repository root, from July 12 through November 10. Reviewed all 136) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 630.60 Tm (pages, including same-day continuation entries and the closing validation and output sections.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 618.40 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 618.40 Tm (Compared the early Figma and emulator recovery worklogs, the September responsive QA entries, the October tablet runtime) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 607.50 Tm (checks, and both November landscape onboarding worklogs. Used November 10 as the direct layout and structure reference for) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 596.60 Tm (this report.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 584.40 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 584.40 Tm (Confirmed the four-page U.S. Letter convention, Helvetica body and heading hierarchy, repeated date titles, right-aligned page) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 573.50 Tm (footers, extractable text, and a lowercase month-and-day filename in the repository root.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 561.30 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 561.30 Tm (Reviewed the December 19 Dev Workstation daily record for Cinerific's M3 Standard Tablet pass. Compared the December 22) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 550.40 Tm (validation results with that checkpoint so the tablet success and the two later phone outcomes stay distinct.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 538.20 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 538.20 Tm (Reviewed the Cinerific branch, cached upstream, committed plists and MCP configuration, and the final snapshot diff from the) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 527.30 Tm (November baseline. Cross-checked tool results for the phone startup failures and the successful local Figma selection.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 515.10 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 515.10 Tm (Confirmed that the archival Alla Vostra PDF under .github is a separate project's worklog. It sits outside the 34-document) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 504.20 Tm (Cinerific history reviewed for this report.) Tj ET
+BT /F2 9.40 Tf 1 0 0 1 36.00 485.20 Tm (Baseline Status Before December 22 Work) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 473.00 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 473.00 Tm (The last Cinerific PDF, dated November 10, recorded profile and authentication layout work on phones and tablets, including) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 462.10 Tm (responsive Welcome scaling and landscape Create Account refinements.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 449.90 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 449.90 Tm (The November snapshot at 10b6569 was the comparison point for the documentation pass. At the beginning of the phone) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 439.00 Tm (checks, Cinerific main was still at that commit with five pending workspace changes and nothing staged.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 426.80 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 426.80 Tm (The December 19 M3 check built the debug APK from committed source and ran it on Cinerific_Standard_Tablet. Its first profile) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 415.90 Tm (and sign-in screen was verified, and the user confirmed the app in a standalone emulator window.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 403.70 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 403.70 Tm (The two phone AVDs already existed. The pending launcher definitions, the workspace MCP configuration change, the local root) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 392.80 Tm (MCP file, and the working snapshot were the five files to preserve while gathering evidence.) Tj ET
+BT /F2 9.40 Tf 1 0 0 1 36.00 373.80 Tm (Main Goals for December 22) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 361.60 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 361.60 Tm (Attempt a basic first-screen check for the Standard Phone and Large Phone, one at a time, using each proposed standalone) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 350.70 Tm (launcher and the app already on the device if available.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 338.50 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 338.50 Tm (Verify the local Figma Desktop connection with a read-only call and identify the selected frame. Keep the IDE connection findings) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 327.60 Tm (distinct from the native MCP tool result.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 315.40 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 315.40 Tm (Record the phone launcher definitions, MCP configuration, and source snapshot with a clear record of what was validated and) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 304.50 Tm (what remains open.) Tj ET
+BT /F1 7.80 Tf 1 0 0 1 370.10 18.00 Tm (Cinerific Work Log - December 22, 2026 \(U.S. EST\) Page 1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 5597 >>
+stream
+BT /F2 11.20 Tf 1 0 0 1 36.00 763.70 Tm (Cinerific Android App Work Log - December 22, 2026 \(U.S. EST\)) Tj ET
+BT /F2 9.40 Tf 1 0 0 1 36.00 732.20 Tm (Work Completed - Phone Launcher Review and Startup Attempts) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 720.00 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 720.00 Tm (Confirmed the repository root and main branch before any emulator work. Compared the five pending files by checksum before) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 709.10 Tm (and after the attempt, and confirmed the same files remained unstaged at that point.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 696.90 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 696.90 Tm (Confirmed that Cinerific_Standard_Phone and Cinerific_Large_Phone were registered in the existing M3 Android SDK. The) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 686.00 Tm (Standard profile has a 1080 by 2400 display and an Android 34 Google APIs image. The Large profile has a 1440 by 3120) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 675.10 Tm (display and an Android 35 Google APIs image.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 662.90 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 662.90 Tm (Validated both launcher property lists with plutil. The Standard Phone launcher selects port 5556, and the Large Phone launcher) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 652.00 Tm (selects port 5558. Each specifies four cores, host graphics, and disabled snapshot load and save.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 639.80 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 639.80 Tm (Ran the Standard Phone directly from the exact plist ProgramArguments. The arm64 emulator found its Android 34 system) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 628.90 Tm (image and exited before opening a standalone window.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 616.70 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 616.70 Tm (Tried the Large Phone only after the Standard launcher exited. The emulator located the Android 35 system image and failed at) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 605.80 Tm (the same point. Both invocations exited with status 134 and reported that the Qt build requires NEON.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 593.60 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 593.60 Tm (ADB was listening locally, but the execution sandbox denied the loopback connection. Device-state write access was scoped to) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 582.70 Tm (the two AVD directories. The approved checks did not require installing an APK, resetting emulator data, or loading either) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 571.80 Tm (LaunchAgent.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 559.60 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 559.60 Tm (The package launch and legibility checks depend on Android reaching its home screen. The two failures occurred before that) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 548.70 Tm (stage, leaving installed-package availability, first-screen behavior, and phone layout unverified.) Tj ET
+BT /F2 9.40 Tf 1 0 0 1 36.00 529.70 Tm (Runtime Outcome) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 517.50 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 517.50 Tm (Standard Phone, port 5556 - standalone startup failed before an emulator window appeared. Android boot and Cinerific screen) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 506.60 Tm (checks remain pending.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 494.40 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 494.40 Tm (Large Phone, port 5558 - standalone startup failed at the same Qt NEON check. Android boot and Cinerific screen checks) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 483.50 Tm (remain pending.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 471.30 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 471.30 Tm (Standard Tablet - the December 19 fresh build and standalone launch remain the latest verified tablet result for this M3 checkout.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 460.40 Tm (That check used the existing tablet profile and preserved its installed app data.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 448.20 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 448.20 Tm (The prior tablet pass establishes the project build and tablet startup checkpoint. The December 22 result identifies a host-side) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 437.30 Tm (phone launcher failure in the environment used for these attempts. A successful phone run still requires evidence from each) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 426.40 Tm (AVD.) Tj ET
+BT /F2 9.40 Tf 1 0 0 1 36.00 407.40 Tm (Work Completed - Launcher Commit) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 395.20 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 395.20 Tm (Commit 37c9627, Added Cinerific Android phone launchers, recorded the Standard Phone and Large Phone plists as a two-file) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 384.30 Tm (change with 60 insertions. The existing Standard Tablet launcher remained the reference for the December 19 check.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 372.10 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 372.10 Tm (Both additions are launch definitions. Their presence in Git and successful plist lint establish the file configuration, while the) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 361.20 Tm (runtime outcome above records the startup attempts separately.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 349.00 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 349.00 Tm (The launcher commit contains no Android source, Gradle configuration, or asset changes. The app package and its launcher) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 338.10 Tm (activity remained the existing Cinerific targets for the next approved smoke check.) Tj ET
+BT /F1 7.80 Tf 1 0 0 1 370.10 18.00 Tm (Cinerific Work Log - December 22, 2026 \(U.S. EST\) Page 2) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 5559 >>
+stream
+BT /F2 11.20 Tf 1 0 0 1 36.00 763.70 Tm (Cinerific Android App Work Log - December 22, 2026 \(U.S. EST\)) Tj ET
+BT /F2 9.40 Tf 1 0 0 1 36.00 732.20 Tm (Work Completed - Figma Desktop and Editor Configuration) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 720.00 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 720.00 Tm (Inspected the workspace MCP files during the initial editor check. The pending VS Code workspace file had an empty servers) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 709.10 Tm (object, while the root project MCP file declared the local Figma Desktop endpoint.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 696.90 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 696.90 Tm (Confirmed that Figma Desktop was listening on IPv4 loopback port 3845. The Cinerific window's Codex log recorded a Figma) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 686.00 Tm (startup timeout. The installed Codex client resolved a local Figma Desktop entry from its own configuration. A separate shell) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 675.10 Tm (probe to loopback was blocked by the sandbox.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 662.90 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 662.90 Tm (Rechecked the selection when the native Figma Desktop MCP server became available. The get_metadata tool on) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 652.00 Tm (figmaDesktop returned the selected frame Intro Frame 3, node 476:6937, from the design's current selection.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 639.80 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 639.80 Tm (Read frame metadata only. The call did not capture a screenshot, switch to the remote Figma connector, or modify any design) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 628.90 Tm (layer or editor setting.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 616.70 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 616.70 Tm (The native selection result verifies the local MCP server and the metadata operation. The separate VS Code session timeout) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 605.80 Tm (remains the recorded result for that editor connection.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 593.60 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 593.60 Tm (Confirmed that the restored tracked .vscode/mcp.json contained the same Figma Desktop server excerpt already embedded in) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 582.70 Tm (the committed November snapshot. Its tree entry and excerpt needed no change for the final snapshot pass.) Tj ET
+BT /F2 9.40 Tf 1 0 0 1 36.00 563.70 Tm (Work Completed - Snapshot and MCP Closeout) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 551.50 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 551.50 Tm (Reviewed the repository generator because its live filesystem walk includes local development files. Prepared intermediate) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 540.60 Tm (snapshot drafts outside the repository and checked the project tree, committed file excerpts, and QA inventory against the) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 529.70 Tm (requested scope.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 517.50 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 517.50 Tm (Reviewed the existing screenshot inventory against the local QA directory during the draft pass. It matched 178 entries by path,) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 506.60 Tm (byte count, and modification time, including 176 Git-ignored files. The inventory describes established QA evidence and contains) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 495.70 Tm (no newly captured phone screenshots.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 483.50 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 483.50 Tm (Used the exact snapshot at 10b6569 for the final minimal edit. Preserved the original initialization note, section order, ignore) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 472.60 Tm (policy, existing project tree entries, and full screenshot inventory rather than replacing those sections with generated output.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 460.40 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 460.40 Tm (Added both new phone launcher paths and their numbered, committed plist excerpts. Added the root MCP file to the inventory as) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 449.50 Tm (a path entry and omitted its file contents. Compared the restored VS Code MCP excerpt against the committed file.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 437.30 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 437.30 Tm (Verified the minimal working version against the November baseline at 75 insertions and zero deletions before the user's final) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 426.40 Tm (commit. The final committed version also updates the header timestamp and lists the now-tracked MCP path without the interim) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 415.50 Tm (untracked note.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 403.30 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 403.30 Tm (Commit a0b103c, Added root MCP configuration and updated the project snapshot, recorded the root configuration and) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 392.40 Tm (snapshot together. Against 10b6569, the committed snapshot contains 76 insertions and one deletion. The root file is tracked at) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 381.50 Tm (that checkpoint.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 369.30 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 369.30 Tm (The final commit retained the historical project tree and QA evidence. The original snapshot generator, Android source, assets,) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 358.40 Tm (and existing VS Code MCP file remained outside the December 22 commits.) Tj ET
+BT /F1 7.80 Tf 1 0 0 1 370.10 18.00 Tm (Cinerific Work Log - December 22, 2026 \(U.S. EST\) Page 3) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 6585 >>
+stream
+BT /F2 11.20 Tf 1 0 0 1 36.00 763.70 Tm (Cinerific Android App Work Log - December 22, 2026 \(U.S. EST\)) Tj ET
+BT /F2 9.40 Tf 1 0 0 1 36.00 732.20 Tm (Validation and Checks Performed) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 720.00 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 720.00 Tm (Verified the date through America/New_York local time and an independent UTC clock reading. December 23 at approximately) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 709.10 Tm (03:32 UTC was still Tuesday, December 22, 2026 in U.S. Eastern Standard Time at UTC-05:00.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 696.90 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 696.90 Tm (Confirmed all 34 historical Cinerific PDFs were readable and four pages each. Checked the output naming against the repository) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 686.00 Tm (root and found this to be the first December 22 worklog.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 673.80 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 673.80 Tm (Linted both committed Android phone plist files, compared their arguments with the two observed launcher attempts, and) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 662.90 Tm (recorded the failed startup results before drawing any conclusions about application behavior or phone layout.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 650.70 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 650.70 Tm (Verified the Figma frame name with the native metadata response and compared the restored workspace MCP excerpt with the) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 639.80 Tm (committed file. Preserved the distinction between the earlier IDE timeout and the successful native tool call.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 627.60 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 627.60 Tm (Ran git diff --check for the delivered launcher, root MCP, and snapshot changes. Verified the final combined snapshot line counts) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 616.70 Tm (and confirmed that main and the cached origin/main both resolved to a0b103c before this PDF was added.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 604.50 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 604.50 Tm (Verified this PDF's four-page Letter geometry, extractable text, Helvetica fonts, repeated date header, and numbered footers.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 593.60 Tm (Rendered and visually inspected all four pages.) Tj ET
+BT /F2 9.40 Tf 1 0 0 1 36.00 574.60 Tm (Files Touched During December 22) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 562.40 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 562.40 Tm (launchd/com.cinerific.standardphone.plist - added the existing Standard Phone definition and its standalone port 5556) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 551.50 Tm (arguments.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 539.30 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 539.30 Tm (launchd/com.cinerific.largephone.plist - added the existing Large Phone definition and its standalone port 5558 arguments.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 527.10 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 527.10 Tm (.mcp.json - recorded the local Figma Desktop configuration in the root of the repository at the final commit.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 514.90 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 514.90 Tm (cinerific_PROJECT_SNAPSHOT.txt - preserved the November reference and QA inventory, added launcher and MCP path) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 504.00 Tm (details, and retained the restored workspace MCP excerpt.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 491.80 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 491.80 Tm (cinerific_worklog_december 22.pdf - added today's worklog at the repository root after the two tooling and documentation) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 480.90 Tm (commits.) Tj ET
+BT /F2 9.40 Tf 1 0 0 1 36.00 461.90 Tm (Commits and Repository State) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 449.70 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 449.70 Tm (37c9627 added both phone launchers. a0b103c recorded the root MCP configuration and snapshot. Both were on main before) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 438.80 Tm (the worklog was generated.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 426.60 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 426.60 Tm (The checkout was clean and the cached upstream comparison showed zero incoming or outgoing commits before the PDF. This) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 415.70 Tm (check used local refs. The worklog remains an unstaged new artifact.) Tj ET
+BT /F2 9.40 Tf 1 0 0 1 36.00 396.70 Tm (Follow-Up Context) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 384.50 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 384.50 Tm (Repeat the Standard and Large phone launches one at a time in the normal M3 desktop environment. With each device booted,) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 373.60 Tm (check its installed Cinerific package and record the first visible screen and any clipping or layout issue.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 361.40 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 361.40 Tm (Treat the Qt NEON message and loopback access restriction as separate observations if the checks are repeated. Keep the) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 350.50 Tm (existing phone AVD data and use the committed launcher settings as the comparison point.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 338.30 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 338.30 Tm (Use the successful native Figma metadata result as the current selection-access checkpoint. If a workflow needs the VS Code) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 327.40 Tm (MCP client specifically, verify that client independently.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 315.20 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 315.20 Tm (Keep the historical QA screenshots available for comparison and record new phone captures only after a live first-screen check) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 304.30 Tm (succeeds.) Tj ET
+BT /F2 9.40 Tf 1 0 0 1 36.00 285.30 Tm (Output Artifact) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 273.10 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 273.10 Tm (Created cinerific_worklog_december 22.pdf as the first December 22 artifact, using the established lowercase month-and-day) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 262.20 Tm (filename and four-page U.S. Letter format.) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 36.00 250.00 Tm (-) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 250.00 Tm (The PDF is the sole repository addition from this documentation pass. The report closes out the observed launcher, selection,) Tj ET
+BT /F1 9.25 Tf 1 0 0 1 46.00 239.10 Tm (and snapshot work while identifying the remaining phone validation.) Tj ET
+BT /F1 7.80 Tf 1 0 0 1 370.10 18.00 Tm (Cinerific Work Log - December 22, 2026 \(U.S. EST\) Page 4) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Title (Cinerific Android App Work Log - December 22, 2026 \(U.S. EST\)) /Author (OpenAI Codex) /Creator (Codex standard-library PDF generator) /Producer (Codex standard-library PDF generator) /CreationDate (D:20261222223455-05'00') >>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000140 00000 n 
+0000000237 00000 n 
+0000000339 00000 n 
+0000000475 00000 n 
+0000006588 00000 n 
+0000006724 00000 n 
+0000012372 00000 n 
+0000012509 00000 n 
+0000018120 00000 n 
+0000018258 00000 n 
+0000024895 00000 n 
+trailer
+<< /Size 14 /Root 1 0 R /Info 13 0 R >>
+startxref
+25150
+%%EOF
